@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="navbar">
+    <h2>Welcome, User!</h2>
+    <a href="book-service.html">Book Service</a>
+    <a href="index.html">Logout</a>
+  </div>
+
+  <div class="content">
+    <h3>Your Vehicles</h3>
+    <ul id="vehicle-list"></ul>
+
+    <h3>Add Vehicle</h3>
+    <form id="vehicleForm">
+      <input type="text" id="regNo" placeholder="Registration Number" required>
+      <input type="text" id="model" placeholder="Model" required>
+      <button type="submit">Add Vehicle</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

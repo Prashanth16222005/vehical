@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Book Service</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Book Vehicle Service</h2>
+    <form id="serviceForm">
+      <label>Vehicle Reg. Number:</label>
+      <input type="text" id="regNo" required>
+
+      <label>Service Type:</label>
+      <select id="serviceType">
+        <option>General Service</option>
+        <option>Oil Change</option>
+        <option>Brake Check</option>
+        <option>Engine Repair</option>
+      </select>
+
+      <label>Date:</label>
+      <input type="date" id="serviceDate" required>
+
+      <button type="submit">Book Now</button>
+    </form>
+    <p id="confirmation"></p>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
